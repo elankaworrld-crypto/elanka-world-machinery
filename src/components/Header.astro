@@ -150,14 +150,20 @@ const navIndustries = Array.from(industryMap.values()).sort((a, b) =>
     </div>
 </header>
 
-<link href="/_pagefind/pagefind-ui.css" rel="stylesheet">
-<script src="/_pagefind/pagefind-ui.js" is:inline></script>
+<link
+  rel="preload"
+  href="/_pagefind/pagefind-ui.css"
+  as="style"
+  onload="this.onload=null;this.rel='stylesheet'"
+/>
+<noscript><link rel="stylesheet" href="/_pagefind/pagefind-ui.css" /></noscript>
+<script src="/_pagefind/pagefind-ui.js" defer is:inline></script>
 
 <script is:inline>
   function initSearch() {
     setTimeout(() => {
       if (typeof PagefindUI !== 'undefined') {
-
+        
         new PagefindUI({
           element: "#search",
           showSubResults: false,
