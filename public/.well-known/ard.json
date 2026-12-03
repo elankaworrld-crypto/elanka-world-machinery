@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:elanka.world:catalog:machinery-shop",
+      "displayName": "E Lanka World Machinery Shop",
+      "type": "text/html",
+      "url": "https://www.elanka.world/shop",
+      "description": "Industrial packaging, date coding, filling, sealing, and food-processing machinery in Sri Lanka.",
+      "representativeQueries": [
+        "industrial packaging machinery supplier in Sri Lanka",
+        "date coding printer and band sealer price in Sri Lanka",
+        "food processing and filling machines Sri Lanka"
+      ]
+    }
+  ]
+}
