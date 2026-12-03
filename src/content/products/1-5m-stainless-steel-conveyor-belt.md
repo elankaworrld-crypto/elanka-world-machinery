@@ -10,6 +10,9 @@ images:
   - "/products/1.5m-conveyor-belt-for-date-coding-machines.webp"
   - "/products/1.5m-conveyor-belt-for-date-coding-machines-in-srilanka.webp"
 categories: ["Packaging Machinery", "Date Coding Machine", "Expiry Date Printing Machine", "Conveyor belt"]
+
+industries: ["Cosmetics Manufacturing", "Beverage Manufacturing", "Pharmaceutical Manufacturing", "Manufacturing", "Spices Manufacturing", "Confectionary Manufacturing"]
+
 youtubeId: "uodOAxGLVHQ"
 features:
   - "Premium heavy-duty stainless steel structural chassis frame"
