@@ -8,6 +8,10 @@ images:
   - "/products/DZ-5002D-vacuum-sealer-in-sri-lanka-for-bakery.webp"
   - "/products/industrail-vacum-sealer-in-sri-lanka.webp"
 categories: ["Packaging Machinery", "Vacuum Sealers", "Sealing Solutions", "Sealing Machines"]
+
+industries: ["Courier & Packaging", "hotels & resorts", "fast food & cafe", "Bakery", "Dry Fish", "Vacuum Packaging Service"]
+
+
 price: "Rs. 265,000"
 offerPrice: ""
 ---

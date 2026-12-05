@@ -7,6 +7,10 @@ images:
   - "/products/DZ-300-PD-Vacuum-Sealer-in-sri-lanka.webp"
   - "/products/DZ-300-PD-Vacuum-Sealer-in-sri-lanka-gallery.webp"
 categories: ["Packaging Machinery", "Vacuum Sealers", "Sealing Solutions", "Sealing Machines"]
+
+
+industries: ["Courier & Packaging", "hotels & resorts", "fast food & cafe", "Bakery", "Dry Fish", "Vacuum Packaging Service"]
+
 price: "Rs. 156,800"
 offerPrice: ""
 ---

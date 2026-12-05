@@ -7,6 +7,9 @@ images:
   - "/products/200g-powder-and-granule-filling-machine-in-sri-lanka.webp"
   - "/products/200g-powder-filling-machine-sri-lanka.webp"
 categories: ["Powder Filling Machines", "Granule Filling Machines","Granule and Powder Filling Machines", "Filling Machines"]
+
+industries: ["Tea Manufacturing", "Pharmaceutical Manufacturing", Spices Grinding & Packaging", "Powder Packaging"]
+
 price: "Rs. 75,000"
 offerPrice: "Rs 75,000"
 ---

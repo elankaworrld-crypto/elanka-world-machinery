@@ -8,6 +8,10 @@ images:
   - "/products/DZ-620-2D-Vacuum-sealer-in Sri-Lanka-sample-image.webp"
   - "/products/DZ-620-2D-Vacuum-sealer-in Sri-Lanka.webp"
 categories: ["Packaging Machinery", "Vacuum Sealers", "Sealing Solutions", "Sealing Machines"]
+
+
+industries: ["Courier & Packaging", "hotels & resorts", "fast food & cafe", "Bakery", "Dry Fish", "Vacuum Packaging Service"]
+
 price: "Rs. 335,000"
 offerPrice: ""
 ---

@@ -7,6 +7,9 @@ images:
   - "/products/1kg-powder-weighing-machine.webp"
   - "/products/1kg-powder-filling-machine-price-in-sri-lanka.webp"
 categories: ["Powder Filling Machines", "Granule Filling Machines", "Granule and Powder Filling Machines", "Filling Machines"]
+
+industries: ["Tea Manufacturing", "Pharmaceutical Manufacturing", Spices Grinding & Packaging", "Powder Packaging"]
+
 price: "Rs. 185,000"
 offerPrice: "Rs 145,000"
 ---
