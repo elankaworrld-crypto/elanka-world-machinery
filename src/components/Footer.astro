@@ -1,81 +1,231 @@
 ---
 const currentYear = new Date().getFullYear();
+
+const solutions = [
+  { label: 'Packaging Machinery in Sri Lanka', href: '/category/packaging-machinery/' },
+  { label: 'Processing Machinery', href: '/category/processing-machinery/' },
+  { label: 'Conveyors', href: '/conveyor/' },
+  { label: 'Machine Shop', href: '/shop/' },
+];
+
+const schemaData = {
+  '@context': 'https://schema.org',
+  '@type': 'LocalBusiness',
+  name: 'E Lanka World International',
+  url: 'https://elanka.world',
+  telephone: '+94-77-634-4758',
+  email: 'info@elanka.world',
+  description:
+    'Commercial and industrial packaging, date coding, filling, sealing, and processing machinery supplier in Sri Lanka.',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: '161, Gangadhara Mawatha',
+    addressLocality: 'Dehiwala-Mount Lavinia',
+    postalCode: '10370',
+    addressCountry: 'LK',
+  },
+  areaServed: {
+    '@type': 'Country',
+    name: 'Sri Lanka',
+  },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:00',
+      closes: '18:00',
+    },
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: 'Saturday',
+      opens: '09:00',
+      closes: '14:00',
+    },
+  ],
+  sameAs: [
+    'https://www.facebook.com/CodingMachineSriLanka/',
+    'https://www.youtube.com/@ELankaWorldInternational/',
+  ],
+};
 ---
 
-<footer class="site-footer" itemscope itemtype="https://schema.org/LocalBusiness">
+<footer class="site-footer" aria-label="Site footer">
   <div class="footer-container">
     <div class="footer-section">
-      <h3 itemprop="name">E Lanka World International</h3>
+      <p class="footer-brand">E Lanka World International</p>
       <p class="description">
-        Sri Lanka's premier destination for high-speed <span itemprop="description">Packaging & Processing Machinery</span>. 
-        Expert solutions for coding, filling, and sealing.
+        Commercial and industrial packaging and processing machinery in Sri Lanka.
+        Solutions for date coding, filling, vacuum packing, conveyors, and sealing.
       </p>
+      <address class="footer-address">
+        161, Gangadhara Mawatha,<br />
+        Dehiwala-Mount Lavinia 10370, Sri Lanka
+      </address>
     </div>
 
-    <div class="footer-section">
-      <h4>Our Solutions</h4>
+    <nav class="footer-section" aria-label="Our Solutions">
+      <p class="footer-heading">Our Solutions</p>
       <ul>
-        <li><a href="#products">Band Sealers</a></li>
-        <li><a href="#products">Inkjet Coders</a></li>
-        <li><a href="#products">Vacuum Packers</a></li>
+        {solutions.map((item) => (
+          <li>
+            <a href={item.href}>{item.label}</a>
+          </li>
+        ))}
       </ul>
-    </div>
+    </nav>
 
     <div class="footer-section">
-      <h4>Connect With Us</h4>
+      <p class="footer-heading">Connect &amp; Hours</p>
+      <ul class="contact-list">
+        <li>
+          Hotline: <a href="tel:+94776344758">+94 77 634 4758</a>
+        </li>
+        <li>
+          Email: <a href="mailto:info@elanka.world">info@elanka.world</a>
+        </li>
+        <li class="hours">
+          Mon – Fri: 9:00 AM – 6:00 PM<br />
+          Saturday: 9:00 AM – 2:00 PM
+        </li>
+      </ul>
       <div class="social-links">
-        <a href="https://web.facebook.com/CodingMachineSriLanka/?_rdc=1&_rdr#" target="_blank" rel="noopener noreferrer">Facebook</a>
-        <a href="https://www.youtube.com/@atlaslanka2116" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a
+          href="https://www.facebook.com/CodingMachineSriLanka/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="E Lanka World International on Facebook"
+        >
+          Facebook
+        </a>
+        <a
+          href="https://www.youtube.com/@ELankaWorldInternational/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="E Lanka World International on YouTube"
+        >
+          YouTube
+        </a>
       </div>
-      <p class="contact-info">
-        Hotline: <span itemprop="telephone">0776344758</span>
-      </p>
     </div>
   </div>
 
   <div class="footer-bottom">
     <p>&copy; {currentYear} E Lanka World International. All Rights Reserved.</p>
   </div>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
 </footer>
 
 <style>
   .site-footer {
-    background-color: #001f3f; /* Matching your Navy Header */
+    background-color: #001f3f;
     color: #ffffff;
     padding: 3rem 0 1rem;
     margin-top: 4rem;
     border-top: 4px solid #2563eb;
   }
+
   .footer-container {
     max-width: 1200px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 2rem;
     padding: 0 1.5rem;
   }
-  h3, h4 { color: #3b82f6; margin-bottom: 1.2rem; }
-  .description { font-size: 0.95rem; line-height: 1.6; color: #cbd5e1; }
-  ul { list-style: none; padding: 0; }
-  ul li { margin-bottom: 0.5rem; }
-  ul li a { color: #cbd5e1; text-decoration: none; font-size: 0.9rem; }
-  ul li a:hover { color: white; text-decoration: underline; }
+
+  .footer-brand,
+  .footer-heading {
+    color: #60a5fa;
+    font-weight: 700;
+    margin: 0 0 1rem;
+  }
+
+  .footer-brand {
+    font-size: 1.15rem;
+  }
+
+  .footer-heading {
+    font-size: 1rem;
+  }
+
+  .description {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #cbd5e1;
+    margin: 0 0 1rem;
+  }
+
+  .footer-address {
+    font-style: normal;
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #94a3b8;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  ul li {
+    margin-bottom: 0.55rem;
+    font-size: 0.9rem;
+    color: #cbd5e1;
+  }
+
+  ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+  }
+
+  ul li a:hover,
+  ul li a:focus-visible {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .hours {
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #94a3b8;
+  }
+
+  .social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1rem;
+  }
+
   .social-links a {
     display: inline-block;
-    margin-right: 15px;
-    color: white;
+    color: #ffffff;
     background: #1e293b;
-    padding: 5px 12px;
+    padding: 0.4rem 0.85rem;
     border-radius: 4px;
     font-size: 0.85rem;
     text-decoration: none;
+    transition: background-color 0.15s ease;
   }
+
+  .social-links a:hover,
+  .social-links a:focus-visible {
+    background: #2563eb;
+  }
+
   .footer-bottom {
     text-align: center;
     margin-top: 3rem;
-    padding-top: 1rem;
+    padding: 1rem 1.5rem 0;
     border-top: 1px solid #1e293b;
     font-size: 0.8rem;
     color: #94a3b8;
+  }
+
+  .footer-bottom p {
+    margin: 0;
   }
 </style>
