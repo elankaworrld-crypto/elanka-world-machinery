@@ -17,6 +17,9 @@ categories:
   - "Hotel Machinery"
   - "Bun Slicer"
   - "Burger Bun Cutter"
+
+industries: ["restaurant & catering", "hotels & resorts", "fast food & cafe", "Bakery"]
+
 features:
   - "Made from 100% food-grade stainless steel"
   - "Designed for smooth and even burger bun cutting"

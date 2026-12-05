@@ -8,6 +8,10 @@ images:
   - "/products/Air-filling-and-sealing-machine.webp"
   - "/products/Gas-flushing-machine-in-sri-lanka.webp"
 categories: ["Packaging Machinery", "Band Sealers", "Gas Flushing Machines", "Air Flushing Band Sealer"]
+
+
+industries: ["Bakery"]
+
 price: "Rs. 185,000"
 offerPrice: ""
 ---

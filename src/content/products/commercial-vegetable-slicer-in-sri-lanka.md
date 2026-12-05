@@ -12,6 +12,8 @@ images:
 
 categories: ["Processing Machinery", "Food Processing Machines", "Chips Making Machines", "Restaurant Machinery", "Hotel Machinery", "Electric Slicer", "Cassava Chips Machinery", "vegetable cutter machine", "hotel kitchen equipment"]
 
+industries: ["restaurant & catering", "hotels & resorts", "fast food & cafe"]
+
 price: "Rs. 75,000"
 offerPrice: "Rs. 62,500"
 ---

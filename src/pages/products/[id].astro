@@ -171,7 +171,9 @@ const toIndustrySlug = (industry: string) =>
           </div>
 
 
-          <h1>{item.data.title}</h1>
+          <h1 data-pagefind-meta="product_title">
+  {item.data.title}
+</h1>
           
           <div class="price-box">
             {item.data.offerPrice ? (
